@@ -197,11 +197,11 @@ Berikut langkah-langkahnya :
 
 53. Setelah itu periksalah folder _buku-alamat _apakah ada tambahan folder yang bernama _dist_, jika ada maka perintah 
     yang diketik tadi sudah benar.
-    ![image](https://user-images.githubusercontent.com/62320002/79691705-54068580-828b-11ea-853b-da575d2b0a6a.png)
+    ![image](https://user-images.githubusercontent.com/62320002/79691711-5b2d9380-828b-11ea-9d75-5419bc73a417.png)
 
 54. Lalu file _dist_ tersebut pindahkanlah ke folder _xampp_ dan masukkan ke folder _htdocs_ seperti pada gambar dibawah 
     ini.
-    ![image](https://user-images.githubusercontent.com/62320002/79691711-5b2d9380-828b-11ea-9d75-5419bc73a417.png)
+    ![image](https://user-images.githubusercontent.com/62320002/79691722-6254a180-828b-11ea-8f87-08d58cd4b24c.png)
 
 55. Lalu ubahlah nama folder _dist_ tadi menjadi _buku-alamat_.
     ![image](https://user-images.githubusercontent.com/62320002/79691727-67b1ec00-828b-11ea-8987-c4777e18dace.png)
