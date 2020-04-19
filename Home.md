@@ -5,7 +5,7 @@ Berikut langkah-langkahnya :
    pilihlah _CSS_. Dan kemudian tunggulah sampai _Installing Packages_-nya selesai.
 
 
-2. Jika proses installnya sudah selesai maka akan muncul kalimat __Directory is already under version control_. 
+2. Jika proses installnya sudah selesai maka akan muncul kalimat _Directory is already under version control_. 
   _Skipping initialization of git. _Seperti pada gambar dibawah ini.
 
 
