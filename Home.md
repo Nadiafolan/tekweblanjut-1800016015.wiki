@@ -3,61 +3,61 @@ Berikut langkah-langkahnya :
 
 1. Klik lah _Windows + R_ di keyboard, lalu ketiklah _cmd_ dan ketiklah _ng new buku-alamat_. Lalu ketiklah _Y_, dan 
    pilihlah _CSS_. Dan kemudian tunggulah sampai _Installing Packages_-nya selesai.
-
+   ![image](https://user-images.githubusercontent.com/62320002/79690332-21a55a00-8284-11ea-8584-3edb3539a85b.png)
 
 2. Jika proses installnya sudah selesai maka akan muncul kalimat _Directory is already under version control_. 
   _Skipping initialization of git._Seperti pada gambar dibawah ini.
-
+   ![image](https://user-images.githubusercontent.com/62320002/79690345-2e29b280-8284-11ea-8308-4c7201f363cc.png)
 
 3. Lalu ketiklah perintah _ng serve_ dan tunggu hingga _Compiled Successfully_.
-
+   ![image](https://user-images.githubusercontent.com/62320002/79690350-34b82a00-8284-11ea-874c-dbd14157e548.png)
 
 4. Lalu bukalah browser dan ketiklah _Localhost:4200_ dan akan muncul tampilan seperti pada di gambar ini.
-
+   ![image](https://user-images.githubusercontent.com/62320002/79690357-3b46a180-8284-11ea-984f-6cb468bfe3de.png)
 
 5. Lalu masuklah ke folder buku-alamat dengan mengetik perintah _cd buku-alamat_. Setelah itu ketiklah perintah _ng add _
-   _@angular/material_ untuk menginstall template yang akan ditampilkan di Localhost tadi.
-
+  _@angular/material_ untuk menginstall template yang akan ditampilkan di Localhost tadi.
+   ![image](https://user-images.githubusercontent.com/62320002/79690367-47326380-8284-11ea-8a24-c579c3e4ce83.png)
 
 6. Tunggulah proses installing hingga muncul pilihan tema seperti dibawah ini.
-
+   ![image](https://user-images.githubusercontent.com/62320002/79690375-51546200-8284-11ea-992d-d524f3988e65.png)
 
 7. Kemudian klik Enter pada pilihan _Indigo/Pink_ dan ketik lah _Y_ hingga seperti pada gambar dibawah ini dan tunggulah 
    prosesnya sampai selesai.
-
+   ![image](https://user-images.githubusercontent.com/62320002/79690386-59140680-8284-11ea-9403-7a6e654de72a.png)
 
 8. Jika prosesnya telah selesai maka akan muncul kalimat _Package Installed Successfully_ seperti pada gambar dibawah ini.
-
+   ![image](https://user-images.githubusercontent.com/62320002/79690393-629d6e80-8284-11ea-8f83-048285331f07.png)
 
 9. Kemudian menerapkan template tersebut ke dalam project yang sedang buat, dengan mengimport komponen material ke dalam 
    modul _app.module.ts._
-
+   ![image](https://user-images.githubusercontent.com/62320002/79690403-6b8e4000-8284-11ea-94ce-27202d2da8c9.png)
 
 10. Lalu jalankan web browser dan hasilnya adalah seperti gambar dibawah.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79690435-92e50d00-8284-11ea-9e57-0e0f1f759239.png)
 
 11. Setelah itu akan membuat komponen yang digunakan dengan material desain. Dan akan membuat 
     toolbar, tambahkan _css .spacer_ pada _app.component.css_.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79690441-9aa4b180-8284-11ea-9ac5-8a3a4ea7016c.png)
 
 12. Tambahkan button _“Tambah Alamat”_ pada _app.component.html_ didalam toolbar yang dibuat. 
-
+    ![image](https://user-images.githubusercontent.com/62320002/79690446-a1cbbf80-8284-11ea-8dc6-207e344b92c4.png)
 
 13. Kemudian Membuat desain card pada _app.component.html_. Gambar pada _matListAvatar_ mengarah pada folder _src/assets_, 
     jika gambar tidak muncul tambahkan gambar terlebih dahulu pada folder _assets_ atau menambahkan “/” dibagian depan “… 
    _assets/avatar.png" alt="...">_. 
-
+    ![image](https://user-images.githubusercontent.com/62320002/79690453-a8f2cd80-8284-11ea-9ca0-9bb8d81d8490.png)
 
 14. Kemudian ketiklah perintah _ng generate component detail-alamat_ seperti pada gambar dibawah ini.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79690460-b019db80-8284-11ea-898c-d62e532b78d1.png)
 
 15. Selanjutnya akan membuat _list menu_, list menu merupakan komponen _Material Desain _untuk menampilkan daftar menu 
     dalam tampilan popup yang muncul setelah sebuah tombol ditekan. List menu yang akan dibuat adalah _DETAIL, EDIT,_ dan 
     _DELETE_. Pertama import komponen yang diperlukan pada _app.module.ts_. 
-
+    ![image](https://user-images.githubusercontent.com/62320002/79690486-d8a1d580-8284-11ea-982b-1d086510fc0e.png)
 
 16. Lalu ketiklah perintah _ng generate component tambah-alamat_ seperti pada gambar dibawah ini.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79690492-e0617a00-8284-11ea-9632-d32fe4251117.png)
 
 17. Selanjutnya menambahkan komponen baru pada atribut _EntryComponents_. 
 
