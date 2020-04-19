@@ -133,78 +133,79 @@ Berikut langkah-langkahnya :
 
 36. Setelah itu klik _Kirim_ dan akan muncul tampilan seperti pada gambar dibawah ini yang menandakan data tersebut sudah 
     ditambahkan pada database tadi.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691596-cb87e500-828a-11ea-852c-d69d8a7e9adb.png)
 
 37. Selanjutnya adalah menampilkan data yang tersedia pada _API_ pada daftar alamat yang sudah dibuat sebelumnya pada 
     aplikasi _Angular_. Dan update-lah file _api.service.ts_. 
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691601-d17dc600-828a-11ea-9bad-92189ce963c4.png)
 
 38. Kemudian update file _app.component.ts_.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691610-e0fd0f00-828a-11ea-8902-5552e37e3dae.png)
 
 39. Lalu periksalah data yang telah ditambahkan tadi dengan cara _localhost/rest-api/index.php/api/data_. Jika sudah 
     muncul data sesuai yang kita masukkan tadi maka sudah benar.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691617-e6f2f000-828a-11ea-9758-2f6b0a5d2086.png)
 
 40. Lalu akan muncul tampilan seperti pada gambar dibawah ini, terdapat tambahan list alamat.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691621-ef4b2b00-828a-11ea-90b1-4e3526d19d54.png)
 
 41. Lalu akan tampak seperti pada gambar dibawah ini.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691623-f70acf80-828a-11ea-9b17-99360cf2ed04.png)
 
 42. Selanjutnya untuk membuat list daftar alamat otomatis diperbaharui, dialog penambahan data ditampilkan dan pengguna 
     sudah mengisi data dan menyimpannya, dialog akan ditutup otomatis oleh perintah _this.dialogRef.close(true);_.  Untuk 
     membuat data secara otomatis diperbaharui maka buka file _app.component.ts_ dan kemudian masukkan code-nya. 
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691632-00943780-828b-11ea-8771-7e24318a12c8.png)
 
 43. Selanjutnya akan menampilkan detail data yang tersimpan, dengan memodifikasi alamat _mat-menu_ pada 
    _app.component.html_. Sesuaiakan trigger pada tombol yang membuka dialog detail data pada file _app.component.html_. 
     Perintah _(click)="detailAlamat(item)"_.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691637-08ec7280-828b-11ea-867d-32ebdf53d86f.png)
 
 44. Buka file _app.component.ts_ dan sesuaikan code-nya. 
+    ![image](https://user-images.githubusercontent.com/62320002/79691644-1144ad80-828b-11ea-9931-ba50545f13f0.png)
 
-
-45. Buka file _detail-alamat.component.ts_ dan sesuaikan code-nya _(object data : any merupakan variabel yang dapat dibaca pada komponen HTML)_.
-
+45. Buka file _detail-alamat.component.ts_ dan sesuaikan code-nya _(object data : any merupakan variabel yang dapat dibaca 
+    pada komponen HTML)_.
+    ![image](https://user-images.githubusercontent.com/62320002/79691653-1a357f00-828b-11ea-99ba-4ea486c53b87.png)
 
 46. Bukalah file _detail-alamat.component.html_ dan sesuaikan code-nya.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691660-215c8d00-828b-11ea-96ab-110403c98cef.png)
 
 47. Selanjutnya membuat sebuah system dimana data Ketika diedit maka akan berubah, lakukan modifikasi pada file tambah- 
    _alamat.component.ts_. Buka file _app.component.html_ dan pastikan tombol _Edit Data_ sudah memuat perintah untuk 
     membuka dialog, dilengkapi dengan parameter item _(editAlamat(item))_. 
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691664-28839b00-828b-11ea-82bf-994503821c5d.png)
 
 48. Sesuaikan code pada _app.component.ts_ untuk fungsi menampilkan dialog formulir.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691675-30433f80-828b-11ea-8575-db01bee727f4.png)
 
 49. Sesuaikan file _tambah-alamat.component.ts_. Variabel data akan diisi oleh data detail alamat jika nilai variabel 
    _itemData_. Perlu melakukan modifikasi juga terhadap file _app.component.ts_ pada fungsi _buatAlamat()_ agar fungsi 
    _simpan(data)_ memiliki dua fungsi yakni menambahkan data baru atau memperbarui data yang sudah ada.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691679-3802e400-828b-11ea-899e-8db357b03334.png)
 
 50. Memasuki Langkah berikutnya adalah menambahkan fungsi penghapusan data, kita perlu untuk melakukan modifikasi pada 
    _app.component.ts_.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691684-3df8c500-828b-11ea-89e9-627c7fbd0ed4.png)
 
 51. Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter _id data_. 
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691696-451fd300-828b-11ea-8b6f-dc4d788d30a4.png)
 
 52. Setelah itu ketiklah _ng build –base-href ./_ dan tunggulah sampai muncul seperti pada tampilan dibawah ini.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691700-4bae4a80-828b-11ea-85ee-4ceccd248f78.png)
 
 53. Setelah itu periksalah folder _buku-alamat _apakah ada tambahan folder yang bernama _dist_, jika ada maka perintah 
     yang diketik tadi sudah benar.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691705-54068580-828b-11ea-853b-da575d2b0a6a.png)
 
 54. Lalu file _dist_ tersebut pindahkanlah ke folder _xampp_ dan masukkan ke folder _htdocs_ seperti pada gambar dibawah 
     ini.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691711-5b2d9380-828b-11ea-9d75-5419bc73a417.png)
 
 55. Lalu ubahlah nama folder _dist_ tadi menjadi _buku-alamat_.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691727-67b1ec00-828b-11ea-8987-c4777e18dace.png)
 
 56. Dan yang terakhir ketiklah _localhost/buku-alamat_ pada browser dan akan muncul tampilan seperti pada gambar dibawah 
     ini.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691738-713b5400-828b-11ea-86e0-6890d8fa8222.png)
