@@ -5,8 +5,8 @@ Berikut langkah-langkahnya :
    pilihlah _CSS_. Dan kemudian tunggulah sampai _Installing Packages_-nya selesai.
    ![image](https://user-images.githubusercontent.com/62320002/79690332-21a55a00-8284-11ea-8584-3edb3539a85b.png)
 
-2. Jika proses installnya sudah selesai maka akan muncul kalimat _Directory is already under version control_. 
-  _Skipping initialization of git._Seperti pada gambar dibawah ini.
+2. Jika proses installnya sudah selesai maka akan muncul kalimat _Directory is already under version control. 
+   Skipping initialization of git_.Seperti pada gambar dibawah ini.
    ![image](https://user-images.githubusercontent.com/62320002/79690345-2e29b280-8284-11ea-8308-4c7201f363cc.png)
 
 3. Lalu ketiklah perintah _ng serve_ dan tunggu hingga _Compiled Successfully_.
@@ -216,7 +216,7 @@ Berikut langkah-langkahnya :
 
     ![image](https://user-images.githubusercontent.com/62320002/79691700-4bae4a80-828b-11ea-85ee-4ceccd248f78.png)
 
-53. Setelah itu periksalah folder _buku-alamat _apakah ada tambahan folder yang bernama _dist_, jika ada maka perintah 
+53. Setelah itu periksalah folder _buku-alamat_ apakah ada tambahan folder yang bernama _dist_, jika ada maka perintah 
     yang diketik tadi sudah benar.
     ![image](https://user-images.githubusercontent.com/62320002/79691711-5b2d9380-828b-11ea-9d75-5419bc73a417.png)
 
