@@ -5,8 +5,8 @@ Berikut langkah-langkahnya :
    pilihlah _CSS_. Dan kemudian tunggulah sampai _Installing Packages_-nya selesai.
 
 
-2. Jika proses installnya sudah selesai maka akan muncul kalimat __Directory is already under version control_. Skipping _
-   _initialization of git. _Seperti pada gambar dibawah ini.
+2. Jika proses installnya sudah selesai maka akan muncul kalimat __Directory is already under version control_. 
+  _Skipping initialization of git. _Seperti pada gambar dibawah ini.
 
 
 3. Lalu ketiklah perintah _ng serve_ dan tunggu hingga _Compiled Successfully_.
