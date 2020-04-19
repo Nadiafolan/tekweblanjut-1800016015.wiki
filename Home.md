@@ -89,42 +89,47 @@ Berikut langkah-langkahnya :
 
 25. Seperti inilah hasilnya setelah melakukan sampai langkah ke sepuluh.
     ![image](https://user-images.githubusercontent.com/62320002/79691237-806cd280-8288-11ea-956b-9fd81530d784.png)
-    ![image](https://user-images.githubusercontent.com/62320002/79691244-89f63a80-8288-11ea-8fae-6c63314fcee1.png)
+    ![image](https://user-images.githubusercontent.com/62320002/79691351-2e787c80-8289-11ea-9007-4be2db2787ec.png)
 
-26. Selanjutnya adalah membuat _API_ menggunakan _Codeigniter_. Pastikan telah connect _Apache_, lalu menginstal _Codeigniter_. Download file dari repositori github _https://github.com/faridsurya/restapi_codeigniter3_, lalu pindahkan ke dalam folder _htdocs_ pada _XAMPP_ dan ubahlah namanya menjadi _rest-api_. Jika semua sudah dilakukan maka akan melanjutkan project tersebut, lalu atur koneksi _HTTP Angular_, perlu untuk memasang modul _HTTP_ pada _app.module.ts_.
-
+26. Selanjutnya adalah membuat _API_ menggunakan _Codeigniter_. Pastikan telah connect _Apache_, lalu menginstal 
+   _Codeigniter_. Download file dari repositori github _https://github.com/faridsurya/restapi_codeigniter3_, lalu 
+    pindahkan ke dalam folder _htdocs_ pada _XAMPP_ dan ubahlah namanya menjadi _rest-api_. Jika semua sudah dilakukan 
+    maka akan melanjutkan project tersebut, lalu atur koneksi _HTTP Angular_, perlu untuk memasang modul _HTTP_ pada 
+   _app.module.ts_.
+    ![image](https://user-images.githubusercontent.com/62320002/79691403-77303580-8289-11ea-9564-a27ea6cb7cdb.png)
+    ![image](https://user-images.githubusercontent.com/62320002/79691411-7eefda00-8289-11ea-8985-c08d1ea9bc96.png)
 
 27. Lalu ketiklah lah perintah _ng g service api_ seperti pada gambar dibawah ini.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691416-86af7e80-8289-11ea-9ac0-1b1289805256.png)
 
 28. Setelah itu buatlah fungsi _“export class ApiService”_ pada _api.service.ts_. 
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691420-8f07b980-8289-11ea-9a4c-bf20d330f4eb.png)
 
 29. Selanjutnya menambahkan kode pada _app.component.ts_ yang nantinya akan digunakan untuk memanggil data pada server 
     melalui komponen _app.component.ts_. Terdapat tiga bagian kode yang harus ditambahkan pada file _app.component.ts_ 
     yaitu _this.getData()_, _this.api_, _status()_. 
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691422-95963100-8289-11ea-94b7-22c59145a286.png)
 
 30. Ketiklah _localhost/rest-api/index.php/api/status_. Jika muncul _OK_ maka cara yang dilakukan diatas sudah benar.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691427-9dee6c00-8289-11ea-8744-ce2484299dce.png)
 
 31. Lalu pada bagian _tambah-alamat.component.html_ ditambahlah code seperti pada gambar dibawah ini.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691432-a5ae1080-8289-11ea-9d40-b14280a25dbd.png)
 
 32. Dan kemudian akan muncul tampilan seperti pada gambar dibawah ini jika mengklik _Add Address_.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691454-cc6c4700-8289-11ea-8e23-25eecc440152.png)
 
 33. Kemudian pada Localhost ketiklah _localhost/phpMyAdmin_, lalu buatlah database-nya seperti pada gambar dibawah ini 
     dengan nama table _alamat_ isilah sesuai dengan ketentuan yang ada.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691457-d55d1880-8289-11ea-8f4d-16e60c85bae3.png)
 
 34. Jika sudah mengisi tabelnya maka akan terlihat seperti pada gambar dibawah ini hasilnya.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691460-e1e17100-8289-11ea-996e-cfa06213d19a.png)
 
 35. Kemudian untuk menambah data baru pada database tadi maka ketiklah perintah _INSERT INTO alamat (‘id’, ‘Name’, ‘HP’, 
     ‘Email’, ‘Address’, ‘City’, ‘Province’, ‘Code Pos’) VALUES (01, ‘Joe Surya’, ‘082392983266’, ‘jooooeeee@gmail.com’, 
     ‘Jl. Kenangan NO. 66 Umbulharjo’, ‘Yogyakarta’, ‘DIY’, ‘23456’);_.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691466-ed349c80-8289-11ea-9c79-f04eeff0ab83.png)
 
 36. Setelah itu klik _Kirim_ dan akan muncul tampilan seperti pada gambar dibawah ini yang menandakan data tersebut sudah 
     ditambahkan pada database tadi.
