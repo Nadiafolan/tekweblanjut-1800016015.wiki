@@ -89,46 +89,54 @@ Berikut langkah-langkahnya :
 25. Seperti inilah hasilnya setelah melakukan sampai langkah ke sepuluh.
 
 
-26. Langkah selanjutnya adalah kita akan membuat API menggunakan Codeigniter. Pertama, pastikan Apache aktif, selanjutnya menginstal Codeigniter dan gunakan Codeigniter yang sudah dikonfirgurasi agar dapat digunakan untuk keperluan pembuatan API. Sebelum itu kita download file dari repositori github https://github.com/faridsurya/restapi_codeigniter3, lalu pindahkan ke dalam folder htdocs pada XAMPP dan ubah Namanya menjadi rest-api. Jika semua bahan sudah siap kita lanjutkan pengerjaanya, Pertama mengatur koneksi HTTP Angular, kita perlu untuk memasang modul HTTP pada app.module.ts.
+26. Selanjutnya adalah membuat _API_ menggunakan _Codeigniter_. Pastikan telah connect _Apache_, lalu menginstal _Codeigniter_. Download file dari repositori github _https://github.com/faridsurya/restapi_codeigniter3_, lalu pindahkan ke dalam folder _htdocs_ pada _XAMPP_ dan ubahlah namanya menjadi _rest-api_. Jika semua sudah dilakukan maka akan melanjutkan project tersebut, lalu atur koneksi _HTTP Angular_, perlu untuk memasang modul _HTTP_ pada _app.module.ts_.
 
 
-27. Lalu ketiklah lah perintah ng g service api seperti pada gambar dibawah ini.
+27. Lalu ketiklah lah perintah _ng g service api_ seperti pada gambar dibawah ini.
 
 
-28. Setelah itu buatlah fungsi “export class ApiService” pada api.service.ts. 
+28. Setelah itu buatlah fungsi _“export class ApiService”_ pada _api.service.ts_. 
 
 
-29. Selanjutnya menambahkan kode pada app.component.ts yang nantinya akan digunakan untuk memanggil data pada server melalui komponen app.component.ts. Terdapat tiga bagian kode yang harus ditambahkan pada file app.component.ts yaitu this.getData(), this.api, status(). 
+29. Selanjutnya menambahkan kode pada _app.component.ts_ yang nantinya akan digunakan untuk memanggil data pada server 
+    melalui komponen _app.component.ts_. Terdapat tiga bagian kode yang harus ditambahkan pada file _app.component.ts_ 
+    yaitu _this.getData()_, _this.api_, _status()_. 
 
 
-30. Ketiklah localhost/rest-api/index.php/api/status. Jika muncul OK maka cara yang dilakukan diatas sudah benar.
+30. Ketiklah _localhost/rest-api/index.php/api/status_. Jika muncul _OK_ maka cara yang dilakukan diatas sudah benar.
 
 
-31. Lalu pada bagian tambah-alamat.component.html ditambahlah code seperti pada gambar dibawah ini.
+31. Lalu pada bagian _tambah-alamat.component.html_ ditambahlah code seperti pada gambar dibawah ini.
 
 
-32. Dan kemudian akan muncul tampilan seperti pada gambar dibawah ini jika mengklik Add Address.
+32. Dan kemudian akan muncul tampilan seperti pada gambar dibawah ini jika mengklik _Add Address_.
 
 
-33. Kemudian pada Localhost ketiklah localhost/phpMyAdmin, lalu buatlah database-nya seperti pada gambar dibawah ini dengan nama table alamat isilah sesuai dengan ketentuan yang ada.
+33. Kemudian pada Localhost ketiklah _localhost/phpMyAdmin_, lalu buatlah database-nya seperti pada gambar dibawah ini 
+    dengan nama table _alamat_ isilah sesuai dengan ketentuan yang ada.
 
 
 34. Jika sudah mengisi tabelnya maka akan terlihat seperti pada gambar dibawah ini hasilnya.
 
 
-35. Kemudian untuk menambah data baru pada database tadi maka ketiklah perintah INSERT INTO alamat (‘id’, ‘Name’, ‘HP’, ‘Email’, ‘Address’, ‘City’, ‘Province’, ‘Code Pos’) VALUES (01, ‘Joe Surya’, ‘082392983266’, ‘jooooeeee@gmail.com’, ‘Jl. Kenangan NO. 66 Umbulharjo’, ‘Yogyakarta’, ‘DIY’, ‘23456’);.
+35. Kemudian untuk menambah data baru pada database tadi maka ketiklah perintah _INSERT INTO alamat (‘id’, ‘Name’, ‘HP’, 
+    ‘Email’, ‘Address’, ‘City’, ‘Province’, ‘Code Pos’) VALUES (01, ‘Joe Surya’, ‘082392983266’, ‘jooooeeee@gmail.com’, 
+    ‘Jl. Kenangan NO. 66 Umbulharjo’, ‘Yogyakarta’, ‘DIY’, ‘23456’);_.
 
 
-36. Setelah itu klik Kirim dan akan muncul tampilan seperti pada gambar dibawah ini yang menandakan data tersebut sudah ditambahkan pada database tadi.
+36. Setelah itu klik _Kirim_ dan akan muncul tampilan seperti pada gambar dibawah ini yang menandakan data tersebut sudah 
+    ditambahkan pada database tadi.
 
 
-37. Tahap selanjutnya adalah kita akan menampilkan data yang tersedia pada API pada daftar alamat yang sudah kita buat sebelumnya di aplikasi Angular. Pertama, update file api.service.ts. 
+37. Selanjutnya adalah menampilkan data yang tersedia pada _API_ pada daftar alamat yang sudah dibuat sebelumnya pada 
+    aplikasi _Angular_. Dan update-lah file _api.service.ts_. 
 
 
-38. Yang kedua adalah Update file app.component.ts .
+38. Kemudian update file _app.component.ts_.
 
 
-39. Lalu periksalah data yang telah ditambahkan tadi dengan cara localhost/rest-api/index.php/api/data. Jika sudah muncul data sesuai yang kita masukkan tadi maka sudah benar.
+39. Lalu periksalah data yang telah ditambahkan tadi dengan cara _localhost/rest-api/index.php/api/data_. Jika sudah 
+    muncul data sesuai yang kita masukkan tadi maka sudah benar.
 
 
 40. Lalu akan muncul tampilan seperti pada gambar dibawah ini, terdapat tambahan list alamat.
@@ -137,47 +145,59 @@ Berikut langkah-langkahnya :
 41. Lalu akan tampak seperti pada gambar dibawah ini.
 
 
-42. Selanjutnya kita akan membuat list daftar alamat otomatis diperbarui, Setelah dialog penambahan data ditampilkan dan pengguna sudah mengisi data lalu menyimpannya, dialog akan ditutup otomatis oleh perintah this.dialogRef.close(true); yang ada pada langkah ke-2. Tapi setelah dialog tertutup data baru tersebut belum masuk ke daftar alamat. Untuk membuat data secara otomatis diperbarui ketika terdapat pembaruan data, buka file app.component.ts dan masukkan kodenya. 
+42. Selanjutnya untuk membuat list daftar alamat otomatis diperbaharui, dialog penambahan data ditampilkan dan pengguna 
+    sudah mengisi data dan menyimpannya, dialog akan ditutup otomatis oleh perintah _this.dialogRef.close(true);_.  Untuk 
+    membuat data secara otomatis diperbaharui maka buka file _app.component.ts_ dan kemudian masukkan code-nya. 
 
 
-43. Tahap selanjutnya kita akan menampilkan detail data yang tersimpan, dengan memodifikasi alamat mat-menu pada app.component.html. Pertama, sesuaiakan trigger pada tombol yang membuka dialog detail data pada file app.component.html. Perintah (click)="detailAlamat(item)". Parameter item merupakan object yang didalamnya terdapat data-data alamat (nama, email, hp, dll). 
+43. Selanjutnya akan menampilkan detail data yang tersimpan, dengan memodifikasi alamat _mat-menu_ pada 
+   _app.component.html_. Sesuaiakan trigger pada tombol yang membuka dialog detail data pada file _app.component.html_. 
+    Perintah _(click)="detailAlamat(item)"_.
 
 
-44. Kedua, buka file app.component.ts dan sesuaikan kodenya. Atribut data:item pada object dialogRef akan mengirimkan data item ke komponen dialog detail data. 
+44. Buka file _app.component.ts_ dan sesuaikan code-nya. 
 
 
-45. Ketiga, buka file detail-alamat.component.ts dan sesuaikan kodenya. Object data : any merupakan variabel yang dapat dibaca pada komponen HTML.
+45. Buka file _detail-alamat.component.ts_ dan sesuaikan code-nya _(object data : any merupakan variabel yang dapat dibaca pada komponen HTML)_.
 
 
-46. Keempat, buka file detail-alamat.component.html dan sesuaikan kodenya, nantinya detail alamat akan menampilkan data user, yang mana user tersebut datanya sudah tersimpan didalam database. 
+46. Bukalah file _detail-alamat.component.html_ dan sesuaikan code-nya.
 
 
-47. Selanjutnya kita akan membuat sebuah system dimana data Ketika diedit maka akan berubah, caranya adalah kita akan menggunakan desain UI yang sama dengan fungsi penambahan data. Kita akan melakukan modifikasi pada file tambah-alamat.component.ts sehingga dapat berfungsi juga untuk melakukan pembaruan data. Pertama, buka file app.component.html dan pastikan tombol Edit Data sudah memuat perintah untuk membuka dialog, dilengkapi dengan parameter item (editAlamat(item)). 
+47. Selanjutnya membuat sebuah system dimana data Ketika diedit maka akan berubah, lakukan modifikasi pada file tambah- 
+   _alamat.component.ts_. Buka file _app.component.html_ dan pastikan tombol _Edit Data_ sudah memuat perintah untuk 
+    membuka dialog, dilengkapi dengan parameter item _(editAlamat(item))_. 
 
 
-48. Kedua, sesuaikan kode pada app.component.ts untuk fungsi menampilkan dialog formulir, Parameter data akan dikirimkan ke dialog sebagai data masukan yang ditampilkan pada formulir. Proses ini mirip dengan prosedur untuk menampilkan detail alamat.
+48. Sesuaikan code pada _app.component.ts_ untuk fungsi menampilkan dialog formulir.
 
 
-49. Ketiga, sesuaikan file tambah-alamat.component.ts. Variabel data akan diisi oleh data detail alamat jika nilai variabel itemData bernilai null. Kita juga perlu melakukan modifikasi juga terhadap file app.component.ts untuk fungsi buatAlamat() agar fungsi simpan(data) memiliki dua fungsi yakni menambahkan data baru atau memperbarui data yang sudah ada. Selanjutnya esuaikan kode pada app.component.ts. Kondisional if(data.id == undefined) pada fungsi simpan(data) adalah untuk membedakan fungsi tambah baru atau pembaruan data. 
+49. Sesuaikan file _tambah-alamat.component.ts_. Variabel data akan diisi oleh data detail alamat jika nilai variabel 
+   _itemData_. Perlu melakukan modifikasi juga terhadap file _app.component.ts_ pada fungsi _buatAlamat()_ agar fungsi 
+   _simpan(data)_ memiliki dua fungsi yakni menambahkan data baru atau memperbarui data yang sudah ada.
 
 
-50. Memasuki Langkah berikutnya adalah menambahkan fungsi penghapusan data, kita perlu untuk melakukan modifikasi pada app.component.ts dan sesuaikan kodenya 
+50. Memasuki Langkah berikutnya adalah menambahkan fungsi penghapusan data, kita perlu untuk melakukan modifikasi pada 
+   _app.component.ts_.
 
 
-51. Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter id data. 
+51. Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter _id data_. 
 
 
-52. Setelah itu ketiklah ng build –base-href ./ dan tunggulah sampai muncul seperti pada tampilan dibawah ini.
+52. Setelah itu ketiklah _ng build –base-href ./_ dan tunggulah sampai muncul seperti pada tampilan dibawah ini.
 
 
-53. Setelah itu periksalah folder buku-alamat apakah ada tambahan folder yang bernama dist, jika ada maka perintah yang diketik tadi sudah benar.
+53. Setelah itu periksalah folder _buku-alamat _apakah ada tambahan folder yang bernama _dist_, jika ada maka perintah 
+    yang diketik tadi sudah benar.
 
 
-54. Lalu file dist tersebut pindahkanlah ke folder xampp dan masukkan ke folder htdocs seperti pada gambar dibawah ini.
+54. Lalu file _dist_ tersebut pindahkanlah ke folder _xampp_ dan masukkan ke folder _htdocs_ seperti pada gambar dibawah 
+    ini.
 
 
-55. Lalu ubahlah nama folder dist tadi menjadi buku-alamat.
+55. Lalu ubahlah nama folder _dist_ tadi menjadi _buku-alamat_.
 
 
-56. Dan yang terakhir ketiklah localhost/buku-alamat pada browser dan akan muncul tampilan seperti pada gambar dibawah ini.
+56. Dan yang terakhir ketiklah _localhost/buku-alamat_ pada browser dan akan muncul tampilan seperti pada gambar dibawah 
+    ini.
 
