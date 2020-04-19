@@ -17,6 +17,7 @@ Berikut langkah-langkahnya :
 
 5. Lalu masuklah ke folder buku-alamat dengan mengetik perintah _cd buku-alamat_. Setelah itu ketiklah perintah _ng add _
   _@angular/material_ untuk menginstall template yang akan ditampilkan di Localhost tadi.
+
    ![image](https://user-images.githubusercontent.com/62320002/79690367-47326380-8284-11ea-8a24-c579c3e4ce83.png)
 
 6. Tunggulah proses installing hingga muncul pilihan tema seperti dibawah ini.
@@ -24,9 +25,11 @@ Berikut langkah-langkahnya :
 
 7. Kemudian klik Enter pada pilihan _Indigo/Pink_ dan ketik lah _Y_ hingga seperti pada gambar dibawah ini dan tunggulah 
    prosesnya sampai selesai.
+
    ![image](https://user-images.githubusercontent.com/62320002/79690386-59140680-8284-11ea-9403-7a6e654de72a.png)
 
 8. Jika prosesnya telah selesai maka akan muncul kalimat _Package Installed Successfully_ seperti pada gambar dibawah ini.
+
    ![image](https://user-images.githubusercontent.com/62320002/79690393-629d6e80-8284-11ea-8f83-048285331f07.png)
 
 9. Kemudian menerapkan template tersebut ke dalam project yang sedang buat, dengan mengimport komponen material ke dalam 
