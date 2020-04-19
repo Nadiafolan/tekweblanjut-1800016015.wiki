@@ -13,6 +13,7 @@ Berikut langkah-langkahnya :
    ![image](https://user-images.githubusercontent.com/62320002/79690350-34b82a00-8284-11ea-874c-dbd14157e548.png)
 
 4. Lalu bukalah browser dan ketiklah _Localhost:4200_ dan akan muncul tampilan seperti pada di gambar ini.
+
    ![image](https://user-images.githubusercontent.com/62320002/79690357-3b46a180-8284-11ea-984f-6cb468bfe3de.png)
 
 5. Lalu masuklah ke folder buku-alamat dengan mengetik perintah _cd buku-alamat_. Setelah itu ketiklah perintah _ng add _
@@ -52,11 +53,13 @@ Berikut langkah-langkahnya :
     ![image](https://user-images.githubusercontent.com/62320002/79690453-a8f2cd80-8284-11ea-9ca0-9bb8d81d8490.png)
 
 14. Kemudian ketiklah perintah _ng generate component detail-alamat_ seperti pada gambar dibawah ini.
+
     ![image](https://user-images.githubusercontent.com/62320002/79690460-b019db80-8284-11ea-898c-d62e532b78d1.png)
 
 15. Selanjutnya akan membuat _list menu_, list menu merupakan komponen _Material Desain _untuk menampilkan daftar menu 
     dalam tampilan popup yang muncul setelah sebuah tombol ditekan. List menu yang akan dibuat adalah _DETAIL, EDIT,_ dan 
     _DELETE_. Pertama import komponen yang diperlukan pada _app.module.ts_. 
+
     ![image](https://user-images.githubusercontent.com/62320002/79690486-d8a1d580-8284-11ea-982b-1d086510fc0e.png)
 
 16. Lalu ketiklah perintah _ng generate component tambah-alamat_ seperti pada gambar dibawah ini.
@@ -67,10 +70,12 @@ Berikut langkah-langkahnya :
 
 18. Setelah itu kita masuk ke dalam _tambah-alamat/tambah-alamat.component.html_ dan masukkan kode HTML yang ada, nantinya 
     kode HTML tersebut akan keluar ketika ingin menambahkan alamat baru. 
+
     ![image](https://user-images.githubusercontent.com/62320002/79691195-4f8c9d80-8288-11ea-885f-9bcbbcfef172.png)
 
 19. Kemudian menambahkan perintah untuk menampilkan dialog tersebut dengan menambahkan beberapa kode ke dalam 
     _app.component.ts_.
+
     ![image](https://user-images.githubusercontent.com/62320002/79691203-56b3ab80-8288-11ea-934b-abc7fedf0d8d.png)
 
 20. Lalu ketiklah perintah _ng g c dialog-konfirmasi_ seperti dibawah ini.
@@ -78,9 +83,11 @@ Berikut langkah-langkahnya :
 
 21. Lalu lanjutkan dengan menambahkan komponen _DetaiAlamatComponent_ pada _EntryComponents_ dalam file _app.module.ts_ 
     dan jangan lupa tambahkan komponen _DetailAlamatComponent_ pada _app.component.ts_.
+
     ![image](https://user-images.githubusercontent.com/62320002/79691217-63d09a80-8288-11ea-880f-15b63efb6265.png)
 
 22. Kemudian masuk ke dalam file _app.compnent.html_ dan tambahkan _“detailAlamat()”_ pada menu _Detail_.
+
     ![image](https://user-images.githubusercontent.com/62320002/79691221-6a5f1200-8288-11ea-8d2b-a7d65e2f957b.png)
 
 23. Kemudian tambahkan kode HTML pada file _dialog-konfirmasi/dialog-konfirmasi.html_.
@@ -114,9 +121,11 @@ Berikut langkah-langkahnya :
     ![image](https://user-images.githubusercontent.com/62320002/79691422-95963100-8289-11ea-94b7-22c59145a286.png)
 
 30. Ketiklah _localhost/rest-api/index.php/api/status_. Jika muncul _OK_ maka cara yang dilakukan diatas sudah benar.
+
     ![image](https://user-images.githubusercontent.com/62320002/79691427-9dee6c00-8289-11ea-8744-ce2484299dce.png)
 
 31. Lalu pada bagian _tambah-alamat.component.html_ ditambahlah code seperti pada gambar dibawah ini.
+
     ![image](https://user-images.githubusercontent.com/62320002/79691432-a5ae1080-8289-11ea-9d40-b14280a25dbd.png)
 
 32. Dan kemudian akan muncul tampilan seperti pada gambar dibawah ini jika mengklik _Add Address_.
@@ -132,6 +141,7 @@ Berikut langkah-langkahnya :
 35. Kemudian untuk menambah data baru pada database tadi maka ketiklah perintah _INSERT INTO alamat (‘id’, ‘Name’, ‘HP’, 
     ‘Email’, ‘Address’, ‘City’, ‘Province’, ‘Code Pos’) VALUES (01, ‘Joe Surya’, ‘082392983266’, ‘jooooeeee@gmail.com’, 
     ‘Jl. Kenangan NO. 66 Umbulharjo’, ‘Yogyakarta’, ‘DIY’, ‘23456’);_.
+
     ![image](https://user-images.githubusercontent.com/62320002/79691466-ed349c80-8289-11ea-9c79-f04eeff0ab83.png)
 
 36. Setelah itu klik _Kirim_ dan akan muncul tampilan seperti pada gambar dibawah ini yang menandakan data tersebut sudah 
@@ -143,6 +153,7 @@ Berikut langkah-langkahnya :
     ![image](https://user-images.githubusercontent.com/62320002/79691601-d17dc600-828a-11ea-9bad-92189ce963c4.png)
 
 38. Kemudian update file _app.component.ts_.
+
     ![image](https://user-images.githubusercontent.com/62320002/79691610-e0fd0f00-828a-11ea-8902-5552e37e3dae.png)
 
 39. Lalu periksalah data yang telah ditambahkan tadi dengan cara _localhost/rest-api/index.php/api/data_. Jika sudah 
@@ -153,6 +164,7 @@ Berikut langkah-langkahnya :
     ![image](https://user-images.githubusercontent.com/62320002/79691621-ef4b2b00-828a-11ea-90b1-4e3526d19d54.png)
 
 41. Lalu akan tampak seperti pada gambar dibawah ini.
+
     ![image](https://user-images.githubusercontent.com/62320002/79691623-f70acf80-828a-11ea-9b17-99360cf2ed04.png)
 
 42. Selanjutnya untuk membuat list daftar alamat otomatis diperbaharui, dialog penambahan data ditampilkan dan pengguna 
@@ -166,10 +178,12 @@ Berikut langkah-langkahnya :
     ![image](https://user-images.githubusercontent.com/62320002/79691637-08ec7280-828b-11ea-867d-32ebdf53d86f.png)
 
 44. Buka file _app.component.ts_ dan sesuaikan code-nya. 
+
     ![image](https://user-images.githubusercontent.com/62320002/79691644-1144ad80-828b-11ea-9931-ba50545f13f0.png)
 
 45. Buka file _detail-alamat.component.ts_ dan sesuaikan code-nya _(object data : any merupakan variabel yang dapat dibaca 
     pada komponen HTML)_.
+
     ![image](https://user-images.githubusercontent.com/62320002/79691653-1a357f00-828b-11ea-99ba-4ea486c53b87.png)
 
 46. Bukalah file _detail-alamat.component.html_ dan sesuaikan code-nya.
@@ -178,6 +192,7 @@ Berikut langkah-langkahnya :
 47. Selanjutnya membuat sebuah system dimana data Ketika diedit maka akan berubah, lakukan modifikasi pada file tambah- 
    _alamat.component.ts_. Buka file _app.component.html_ dan pastikan tombol _Edit Data_ sudah memuat perintah untuk 
     membuka dialog, dilengkapi dengan parameter item _(editAlamat(item))_. 
+
     ![image](https://user-images.githubusercontent.com/62320002/79691664-28839b00-828b-11ea-82bf-994503821c5d.png)
 
 48. Sesuaikan code pada _app.component.ts_ untuk fungsi menampilkan dialog formulir.
@@ -186,16 +201,19 @@ Berikut langkah-langkahnya :
 49. Sesuaikan file _tambah-alamat.component.ts_. Variabel data akan diisi oleh data detail alamat jika nilai variabel 
    _itemData_. Perlu melakukan modifikasi juga terhadap file _app.component.ts_ pada fungsi _buatAlamat()_ agar fungsi 
    _simpan(data)_ memiliki dua fungsi yakni menambahkan data baru atau memperbarui data yang sudah ada.
+
     ![image](https://user-images.githubusercontent.com/62320002/79691679-3802e400-828b-11ea-899e-8db357b03334.png)
 
 50. Memasuki Langkah berikutnya adalah menambahkan fungsi penghapusan data, kita perlu untuk melakukan modifikasi pada 
    _app.component.ts_.
+
     ![image](https://user-images.githubusercontent.com/62320002/79691684-3df8c500-828b-11ea-89e9-627c7fbd0ed4.png)
 
 51. Pastikan perintah hapus pada tombol sudah dilengkapi dengan paramter _id data_. 
     ![image](https://user-images.githubusercontent.com/62320002/79691696-451fd300-828b-11ea-8b6f-dc4d788d30a4.png)
 
 52. Setelah itu ketiklah _ng build –base-href ./_ dan tunggulah sampai muncul seperti pada tampilan dibawah ini.
+
     ![image](https://user-images.githubusercontent.com/62320002/79691700-4bae4a80-828b-11ea-85ee-4ceccd248f78.png)
 
 53. Setelah itu periksalah folder _buku-alamat _apakah ada tambahan folder yang bernama _dist_, jika ada maka perintah 
