@@ -45,7 +45,7 @@ Berikut langkah-langkahnya :
 
 13. Kemudian Membuat desain card pada _app.component.html_. Gambar pada _matListAvatar_ mengarah pada folder _src/assets_, 
     jika gambar tidak muncul tambahkan gambar terlebih dahulu pada folder _assets_ atau menambahkan “/” dibagian depan “… 
-   _assets/avatar.png" alt="...">_. 
+   _assets/avatar.png" alt="...">_.
     ![image](https://user-images.githubusercontent.com/62320002/79690453-a8f2cd80-8284-11ea-9ca0-9bb8d81d8490.png)
 
 14. Kemudian ketiklah perintah _ng generate component detail-alamat_ seperti pada gambar dibawah ini.
@@ -60,34 +60,36 @@ Berikut langkah-langkahnya :
     ![image](https://user-images.githubusercontent.com/62320002/79690492-e0617a00-8284-11ea-9632-d32fe4251117.png)
 
 17. Selanjutnya menambahkan komponen baru pada atribut _EntryComponents_. 
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691191-48fe2600-8288-11ea-83b2-40eec5534bd4.png)
 
 18. Setelah itu kita masuk ke dalam _tambah-alamat/tambah-alamat.component.html_ dan masukkan kode HTML yang ada, nantinya 
     kode HTML tersebut akan keluar ketika ingin menambahkan alamat baru. 
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691195-4f8c9d80-8288-11ea-885f-9bcbbcfef172.png)
 
 19. Kemudian menambahkan perintah untuk menampilkan dialog tersebut dengan menambahkan beberapa kode ke dalam 
     _app.component.ts_.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691203-56b3ab80-8288-11ea-934b-abc7fedf0d8d.png)
 
 20. Lalu ketiklah perintah _ng g c dialog-konfirmasi_ seperti dibawah ini.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691211-5ca98c80-8288-11ea-9d04-0f116a44c006.png)
 
 21. Lalu lanjutkan dengan menambahkan komponen _DetaiAlamatComponent_ pada _EntryComponents_ dalam file _app.module.ts_ 
     dan jangan lupa tambahkan komponen _DetailAlamatComponent_ pada _app.component.ts_.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691217-63d09a80-8288-11ea-880f-15b63efb6265.png)
 
 22. Kemudian masuk ke dalam file _app.compnent.html_ dan tambahkan _“detailAlamat()”_ pada menu _Detail_.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691221-6a5f1200-8288-11ea-8d2b-a7d65e2f957b.png)
 
 23. Kemudian tambahkan kode HTML pada file _dialog-konfirmasi/dialog-konfirmasi.html_.
+    ![image](https://user-images.githubusercontent.com/62320002/79691226-721eb680-8288-11ea-81ef-45c842349bbd.png)
 
-
-24. Selanjutnya tambahkan _fungsi konfirmasi()_ pada _dialog-konfirmasi/dialog-konfirmasi.ts_ untuk memberikan nilai_ true_ saat pengguna menekan tombol _Yes, Delete!_. 
-
+24. Selanjutnya tambahkan _fungsi konfirmasi()_ pada _dialog-konfirmasi/dialog-konfirmasi.ts_ untuk memberikan nilai_ 
+    true_ saat pengguna menekan tombol _Yes, Delete!_. 
+    ![image](https://user-images.githubusercontent.com/62320002/79691231-7945c480-8288-11ea-83a9-656542c78735.png)
 
 25. Seperti inilah hasilnya setelah melakukan sampai langkah ke sepuluh.
-
+    ![image](https://user-images.githubusercontent.com/62320002/79691237-806cd280-8288-11ea-956b-9fd81530d784.png)
+    ![image](https://user-images.githubusercontent.com/62320002/79691244-89f63a80-8288-11ea-8fae-6c63314fcee1.png)
 
 26. Selanjutnya adalah membuat _API_ menggunakan _Codeigniter_. Pastikan telah connect _Apache_, lalu menginstal _Codeigniter_. Download file dari repositori github _https://github.com/faridsurya/restapi_codeigniter3_, lalu pindahkan ke dalam folder _htdocs_ pada _XAMPP_ dan ubahlah namanya menjadi _rest-api_. Jika semua sudah dilakukan maka akan melanjutkan project tersebut, lalu atur koneksi _HTTP Angular_, perlu untuk memasang modul _HTTP_ pada _app.module.ts_.
 
